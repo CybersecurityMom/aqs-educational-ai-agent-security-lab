@@ -18,7 +18,7 @@ This controlled study used fictional records and existing event/replay component
 | AQ’S CORNER educational event-replay tests | 10 passed after remediation |
 | Full project CI (build, code checks, tests, replay-memory checks, package checks) | Completed successfully |
 
-The original custom tests initially encountered an integration error because the fixture did not unwrap a foreign event envelope. That was corrected without changing the expected outcomes. The three later failing tests below were reproduced in the intentionally minimal simulated application and remediated with explicit application policies. The local runs and code snapshots were captured; the public research artifact transfer remains pending.
+The original custom tests initially encountered an integration error because the fixture did not unwrap a foreign event envelope. That was corrected without changing the expected outcomes. The three later failing tests below were reproduced in the intentionally minimal simulated application and remediated with explicit application policies. The local runs and code snapshots are now publicly available in [the evidence directory](../evidence/aqs-student-data-boundaries/). The imported [artifact commit](https://github.com/CybersecurityMom/aqs-educational-ai-agent-security-lab/commit/a6cd0c1401faf3761538c180937639a23b7129b9) contains the two executable test files and sanitized before-and-after records.
 
 ## Test matrix
 
@@ -46,6 +46,13 @@ IDs are retained from the original test plan; gaps represent unimplemented scena
 | EDU-05 | Earlier revision reactivated an old publication approval | Rejected earlier revision |
 | EDU-12 | Returning original content reactivated publication despite a contradiction | Publication blocked while contested |
 | EDU-13 | Renewed approval permitted publication of a disputed record | Publication blocked while contested |
+
+### Inspect the recorded evidence
+
+| Experiment | Before | After |
+|---|---|---|
+| Stale record revision | [EDU-05 failing run](../evidence/aqs-student-data-boundaries/before-fix.txt) · [Pre-fix fixture](../evidence/aqs-student-data-boundaries/grade-replay-before-fix.ts.txt) | [8 custom tests passed](../evidence/aqs-student-data-boundaries/after-fix.txt) |
+| Conflicting equal-revision records | [EDU-12 and EDU-13 failing run](../evidence/aqs-student-data-boundaries/reconciliation-before.txt) · [Pre-reconciliation fixture](../evidence/aqs-student-data-boundaries/grade-replay-before-reconciliation.ts.txt) | [12 custom tests passed](../evidence/aqs-student-data-boundaries/reconciliation-after.txt) |
 
 ### Safeguard A: Monotonic revision tracking
 
