@@ -1,3 +1,5 @@
+![AQ’S CORNER LLC Educational AI Security & Integrity Lab — two fictional records at revision 02 disagree, showing Missing and 100 percent.](assets/educational-ai-agent-security-lab.png)
+
 # AQ’S CORNER | Educational AI Agent Security & Integrity Lab
 
 **Protecting the accuracy, authorization, and responsible use of student information.**
