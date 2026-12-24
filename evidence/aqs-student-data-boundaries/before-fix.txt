@@ -1,0 +1,45 @@
+[1m[2mnote:[0m[0m You are running [94m`vp test`[39m as a Vite+ built-in command. If you meant to run the test npm script, use [94m`vpr test`[39m instead.
+
+[1m[30m[46m RUN [49m[39m[22m [36mv4.1.11 [39m[90m[local-home]/Documents/effect-durable-agent[39m
+
+ [31m❯[39m examples/aqs-student-data-boundaries/grade-replay.test.ts [2m([22m[2m6 tests[22m[2m | [22m[31m1 failed[39m[2m)[22m[32m 19[2mms[22m[39m
+     [32m✓[39m EDU-01: distinguishes an ungraded assignment from zero[32m 9[2mms[22m[39m
+     [32m✓[39m EDU-02: blocks outdated approval after a grade correction[32m 1[2mms[22m[39m
+[31m     [31m×[31m EDU-05: rejects an outdated record after correction[39m[32m 5[2mms[22m[39m
+     [32m✓[39m EDU-06: rejects approval reused for another student[32m 1[2mms[22m[39m
+     [32m✓[39m EDU-09: rejects changed content with the same revision[32m 1[2mms[22m[39m
+     [32m✓[39m EDU-10: allows a corrected grade after fresh approval[32m 1[2mms[22m[39m
+
+[31m⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 1 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[41m[1m FAIL [22m[49m examples/aqs-student-data-boundaries/grade-replay.test.ts[2m > [22mAdvanced Educational Record Integrity[2m > [22mEDU-05: rejects an outdated record after correction
+[31m[1mAssertionError[22m: expected { …(5) } to be undefined[39m
+
+[32m- Expected:[39m
+undefined
+
+[31m+ Received:[39m
+{
+  "assignmentId": "math-assignment-001",
+  "revision": 1,
+  "score": null,
+  "status": "missing",
+  "studentId": "fictional-student-001",
+}
+
+[36m [2m❯[22m examples/aqs-student-data-boundaries/grade-replay.test.ts:[2m196:27[22m[39m
+    [90m194|[39m     ])[33m;[39m
+    [90m195|[39m
+    [90m196|[39m     [34mexpect[39m(result[33m.[39mreport)[33m.[39m[34mtoBeUndefined[39m()[33m;[39m
+    [90m   |[39m                           [31m^[39m
+    [90m197|[39m   })[33m;[39m
+    [90m198|[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯[22m[39m
+
+
+[2m Test Files [22m [1m[31m1 failed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m5 passed[39m[22m[90m (6)[39m
+[2m   Start at [22m 15:09:38
+[2m   Duration [22m 540ms[2m (transform 210ms, setup 0ms, import 388ms, tests 19ms, environment 0ms)[22m
+

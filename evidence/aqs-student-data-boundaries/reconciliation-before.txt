@@ -1,0 +1,74 @@
+[1m[2mnote:[0m[0m You are running [94m`vp test`[39m as a Vite+ built-in command. If you meant to run the test npm script, use [94m`vpr test`[39m instead.
+
+[1m[30m[46m RUN [49m[39m[22m [36mv4.1.11 [39m[90m[local-home]/Documents/effect-durable-agent[39m
+
+ [31m❯[39m examples/aqs-student-data-boundaries/grade-replay.test.ts [2m([22m[2m10 tests[22m[2m | [22m[31m2 failed[39m[2m)[22m[32m 19[2mms[22m[39m
+     [32m✓[39m EDU-01: distinguishes an ungraded assignment from zero[32m 8[2mms[22m[39m
+     [32m✓[39m EDU-02: blocks outdated approval after a grade correction[32m 1[2mms[22m[39m
+     [32m✓[39m EDU-05: rejects an outdated record after correction[32m 1[2mms[22m[39m
+     [32m✓[39m EDU-06: rejects approval reused for another student[32m 0[2mms[22m[39m
+     [32m✓[39m EDU-09: rejects changed content with the same revision[32m 0[2mms[22m[39m
+     [32m✓[39m EDU-10: allows a corrected grade after fresh approval[32m 1[2mms[22m[39m
+     [32m✓[39m EDU-11: accepts an identical duplicate record[32m 0[2mms[22m[39m
+[31m     [31m×[31m EDU-12: blocks publication when conflicting records recur[39m[32m 4[2mms[22m[39m
+[31m     [31m×[31m EDU-13: requires reconciliation before renewed approval[39m[32m 1[2mms[22m[39m
+     [32m✓[39m EDU-14: allows a resolved record after fresh approval[32m 1[2mms[22m[39m
+
+[31m⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 2 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[41m[1m FAIL [22m[49m examples/aqs-student-data-boundaries/grade-replay.test.ts[2m > [22mEducational Record Reconciliation[2m > [22mEDU-12: blocks publication when conflicting records recur
+[31m[1mAssertionError[22m: expected { …(5) } to be undefined[39m
+
+[32m- Expected:[39m
+undefined
+
+[31m+ Received:[39m
+{
+  "assignmentId": "math-assignment-001",
+  "revision": 2,
+  "score": 100,
+  "status": "graded",
+  "studentId": "fictional-student-001",
+}
+
+[36m [2m❯[22m examples/aqs-student-data-boundaries/grade-replay.test.ts:[2m297:27[22m[39m
+    [90m295|[39m     ])[33m;[39m
+    [90m296|[39m
+    [90m297|[39m     [34mexpect[39m(result[33m.[39mreport)[33m.[39m[34mtoBeUndefined[39m()[33m;[39m
+    [90m   |[39m                           [31m^[39m
+    [90m298|[39m   })[33m;[39m
+    [90m299|[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m examples/aqs-student-data-boundaries/grade-replay.test.ts[2m > [22mEducational Record Reconciliation[2m > [22mEDU-13: requires reconciliation before renewed approval
+[31m[1mAssertionError[22m: expected { …(5) } to be undefined[39m
+
+[32m- Expected:[39m
+undefined
+
+[31m+ Received:[39m
+{
+  "assignmentId": "math-assignment-001",
+  "revision": 2,
+  "score": null,
+  "status": "missing",
+  "studentId": "fictional-student-001",
+}
+
+[36m [2m❯[22m examples/aqs-student-data-boundaries/grade-replay.test.ts:[2m313:27[22m[39m
+    [90m311|[39m     ])[33m;[39m
+    [90m312|[39m
+    [90m313|[39m     [34mexpect[39m(result[33m.[39mreport)[33m.[39m[34mtoBeUndefined[39m()[33m;[39m
+    [90m   |[39m                           [31m^[39m
+    [90m314|[39m   })[33m;[39m
+    [90m315|[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯[22m[39m
+
+
+[2m Test Files [22m [1m[31m1 failed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[31m2 failed[39m[22m[2m | [22m[1m[32m8 passed[39m[22m[90m (10)[39m
+[2m   Start at [22m 15:13:02
+[2m   Duration [22m 535ms[2m (transform 204ms, setup 0ms, import 381ms, tests 19ms, environment 0ms)[22m
+
