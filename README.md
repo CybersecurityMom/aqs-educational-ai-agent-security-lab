@@ -17,7 +17,7 @@ An independent research initiative by [AQ’S CORNER LLC](https://aqscorner.com)
 | Broader upstream project CI | Completed successfully |
 | Actual student records or live AI models | None used |
 
-The reported results came from a local macOS run on December 24, 2026. The original executable research and sanitized evidence files are awaiting transfer from the validated local branch. The results are **not** findings against a school, a commercial product, or the underlying framework.
+The reported results came from a local macOS run on December 24, 2026. The original executable research and sanitized evidence files were imported from the validated local branch in [the artifact commit](https://github.com/CybersecurityMom/aqs-educational-ai-agent-security-lab/commit/a6cd0c1401faf3761538c180937639a23b7129b9). The results are **not** findings against a school, a commercial product, or the underlying framework.
 
 ## Why this matters
 
@@ -41,6 +41,13 @@ A student record marked missing is not the same as an assignment awaiting a grad
 - [Practical evaluation checklist for schools and EdTech teams](docs/school-evaluation-checklist.md)
 - [Research contribution guidelines](CONTRIBUTING.md)
 
+## Run and inspect the research
+
+- [Executable test cases](examples/aqs-student-data-boundaries/)
+- [Sanitized before-and-after evidence and fixture snapshots](evidence/aqs-student-data-boundaries/)
+- [Final recorded run: 12 passing custom tests](evidence/aqs-student-data-boundaries/reconciliation-after.txt)
+- [Reproduction instructions](docs/methodology.md)
+
 ## Phase 01: Two illustrative safeguards
 
 1. **Revision tracking** — Reject older records for the same student and assignment when a newer revision has already been received.
@@ -53,7 +60,7 @@ These controls are a proof of concept, not a production architecture. Production
 - [x] Establish an existing framework baseline and define application-level security requirements.
 - [x] Reproduce and remediate stale-record and same-revision conflict scenarios.
 - [x] Run custom tests and broader project validation locally.
-- [ ] Import the validated test source and sanitized evidence into this repository.
+- [x] Import the validated test source and sanitized evidence into this repository.
 - [ ] Evaluate retake and grading-status transitions.
 - [ ] Test source provenance, corrections, and cross-school isolation.
 - [ ] Conduct live-model evaluation with synthetic data.
