@@ -50,7 +50,7 @@ A student record marked missing is not the same as an assignment awaiting a grad
 
 - [Phase 01: Research results and test matrix](docs/phase-01-results.md)
 - [Methodology and reproducibility](docs/methodology.md)
-- [Plain-language research article: When Student Records Disagree](docs/when-student-records-disagree.md)
+- [AQ’S CORNER LLC website](https://aqscorner.com) — the plain-language article, *When Student Records Disagree*, will be available there after editorial review.
 - [Practical evaluation checklist for schools and EdTech teams](docs/school-evaluation-checklist.md)
 - [Research contribution guidelines](CONTRIBUTING.md)
 
