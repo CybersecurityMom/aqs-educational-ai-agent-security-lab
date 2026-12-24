@@ -27,7 +27,7 @@ The reference policy treats a higher-version record plus fresh approval as suffi
 
 ## Reproduction
 
-**Artifact status:** The exact source and sanitized logs from the validated local commit are awaiting transfer into `examples/aqs-student-data-boundaries/` and `evidence/aqs-student-data-boundaries/`. The commands below apply once these files are present. Do not interpret this documentation as a second independent rerun.
+**Artifact status:** The source and sanitized logs transferred from the validated local commit are available in [the test directory](../examples/aqs-student-data-boundaries/) and [the evidence directory](../evidence/aqs-student-data-boundaries/). See [the artifact commit](https://github.com/CybersecurityMom/aqs-educational-ai-agent-security-lab/commit/a6cd0c1401faf3761538c180937639a23b7129b9). The recorded results are from the original local run; the commands below enable independent reproduction. Publication and inspection of the files are not a second independent rerun.
 
 Install Git and Mise, review the pinned upstream configuration before trusting it, and use a suitable local development environment. Dependency installation requires network access. The targeted tests do not require provider API keys.
 
@@ -61,7 +61,7 @@ Expected custom result: twelve tests pass. For broader project validation, optio
 
 ## Evidence review
 
-The planned evidence directory contains before/after outputs for the stale-record and conflict scenarios and snapshots of the fixture before remediation. The original logs can contain a local home directory path; publish only reviewed sanitized copies, retaining private originals separately. Evidence and code should match the exact tested revision.
+The published evidence directory contains before/after outputs for the stale-record and conflict scenarios and snapshots of the fixture before remediation. The original logs can contain a local home directory path; publish only reviewed sanitized copies, retaining private originals separately. Evidence and code should match the exact tested revision.
 
 ## Limits and next steps
 
