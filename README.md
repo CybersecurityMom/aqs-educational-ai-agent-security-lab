@@ -68,7 +68,7 @@ These controls are a proof of concept, not a production architecture. Production
 
 ## Technical attribution
 
-Phase 01 builds on the MIT-licensed [effect-durable-agent](https://github.com/advait/effect-durable-agent) project, version 0.9.0, pinned to commit [`8a89ff5dae2f100ed9e9efa06c09968dfbaaff91`](https://github.com/advait/effect-durable-agent/tree/8a89ff5dae2f100ed9e9efa06c09968dfbaaff91). This is an independent AQ’S CORNER research project, not an official project endorsement or affiliation. Any upstream code distributed here must retain its applicable copyright and license notices.
+Phase 01 builds on Advait Shinde’s MIT-licensed [effect-durable-agent](https://github.com/advait/effect-durable-agent) project, version 0.9.0, pinned to commit [`8a89ff5dae2f100ed9e9efa06c09968dfbaaff91`](https://github.com/advait/effect-durable-agent/tree/8a89ff5dae2f100ed9e9efa06c09968dfbaaff91). This is an independent AQ’S CORNER research project, not an official project endorsement or affiliation. The original [MIT copyright and license notice](licenses/effect-durable-agent-LICENSE.txt), copyright © 2026 Advait Shinde, is preserved in this repository. The custom educational research scenarios, observations, and proposed application safeguards are AQ’S CORNER LLC’s independent work.
 
 ## Collaborate
 
