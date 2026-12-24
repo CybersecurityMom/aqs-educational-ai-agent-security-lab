@@ -10,7 +10,7 @@ Many people are familiar with AI chatbots that answer questions or generate text
 
 ## What AQ’S CORNER LLC investigated
 
-As a parent with more than a decade of software testing experience and a background in cybersecurity, I wanted to examine how these problems could be represented in a controlled research environment. AQ’S CORNER LLC developed an independent educational AI security and integrity lab using components of the open-source effect-durable-agent framework. The lab used fictional student records, simulated approvals, and application-level rules to explore how workflows respond to changed, stale, or contradictory information. This first phase did not involve a live AI model, an actual school system, commercial education products, or real student information. Its purpose was to demonstrate potential design considerations and test safeguards, not to assess a particular school or vendor.
+As a parent with more than a decade of software testing experience and a background in cybersecurity, I wanted to examine how these problems could be represented in a controlled research environment. AQ’S CORNER LLC developed an independent educational AI security and integrity lab using components of [effect-durable-agent](https://github.com/advait/effect-durable-agent), an open-source framework created by Advait Shinde. The lab used fictional student records, simulated approvals, and application-level rules to explore how workflows respond to changed, stale, or contradictory information. This first phase did not involve a live AI model, an actual school system, commercial education products, or real student information. Its purpose was to demonstrate potential design considerations and test safeguards, not to assess a particular school or vendor.
 
 The research began with 30 existing framework tests, which all passed, before introducing 12 custom educational and student-data tests. Three test scenarios subsequently reproduced policy failures in our simulated application. Two safeguards were implemented to address those behaviors, and all 12 custom tests passed during the final targeted run. The broader repository's continuous integration validation also completed successfully. These results support the behavior of the prototype under the tested conditions, not a conclusion that real-world AI systems are universally safe or unreliable.
 
@@ -56,7 +56,7 @@ The first phase of the AQ’S CORNER Educational AI Agent Security & Integrity L
 - [Institute of Education Sciences — Helping District Leaders Make Informed Decisions about AI](https://ies.ed.gov/use-work/resource-library/resource/other-resource/helping-district-leaders-make-informed-decisions-about-ai)
 - [U.S. Department of Education Student Privacy Policy Office — FERPA](https://studentprivacy.ed.gov/ferpa)
 - [OWASP Top 10 for Agentic Applications](https://genai.owasp.org/top-10-for-agentic-applications-2026/)
-- [effect-durable-agent — upstream technical foundation](https://github.com/advait/effect-durable-agent)
+- [Advait Shinde — effect-durable-agent, MIT-licensed upstream technical foundation](https://github.com/advait/effect-durable-agent)
 
 **AQ’S CORNER LLC** | [aqscorner.com](https://aqscorner.com)
 
