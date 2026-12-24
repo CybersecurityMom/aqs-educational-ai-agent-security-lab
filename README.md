@@ -19,6 +19,17 @@ An independent research initiative by [AQ’S CORNER LLC](https://aqscorner.com)
 
 The reported results came from a local macOS run on December 24, 2026. The original executable research and sanitized evidence files were imported from the validated local branch in [the artifact commit](https://github.com/CybersecurityMom/aqs-educational-ai-agent-security-lab/commit/a6cd0c1401faf3761538c180937639a23b7129b9). The results are **not** findings against a school, a commercial product, or the underlying framework.
 
+## What is original to this research?
+
+The existing effect-durable-agent framework was the technical starting point, not the research itself. AQ’S CORNER LLC first ran its original authorization and example tests to establish a baseline, then developed and executed a separate educational security lab using AI-assisted development. The original project supplied reusable event and sandbox projection components; AQ’S CORNER defined the educational research questions, synthetic scenarios, twelve custom tests, application-level policy checks, and remediation experiments. The custom safeguards reside in our research fixtures, not in changes to the upstream framework's core implementation.
+
+| Upstream foundation | AQ’S CORNER independent research |
+| --- | --- |
+| Existing framework, event envelopes, and sandbox projection | Educational research questions and fictional school scenarios |
+| Existing authorization and example suites | Twelve custom tests and expected security outcomes |
+| Existing runtime and replay components | Application-specific revision tracking and conflict-aware publication safeguards |
+| Existing project validation tooling | Documented test failures, remediation evidence, and research interpretation |
+
 ## Why this matters
 
 A student record marked missing is not the same as an assignment awaiting a grade. A correction can be overwritten by delayed synchronization. Two systems may claim to have the latest record while providing contradictory information. An AI-enabled workflow must establish whether an action is still authorized and whether its supporting information is sufficiently trustworthy.
